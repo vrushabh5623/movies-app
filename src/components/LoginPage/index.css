@@ -1,0 +1,98 @@
+.login-bg-main-conatiner {
+  background-image: url('https://i.postimg.cc/RFkbKwy5/netfilx-1.png');
+  height: 100vh;
+  width: 100vw;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  padding: 30px 0px 0px 50px;
+}
+
+.username-label {
+  font-weight: 700;
+  font-style: bold;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 1%;
+  color: #ffffff;
+  text-transform: uppercase;
+  position: fixed;
+}
+.user-input {
+  width: 360px;
+  height: 40px;
+  margin-top: 24px;
+  border-radius: 2px;
+  background-color: #333333;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #ffffff;
+  padding-left: 20px;
+}
+.user-input-pass {
+  width: 360px;
+  height: 40px;
+  margin-top: 24px;
+  border-radius: 2px;
+  background-color: #333333;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #ffffff;
+  padding-left: 20px;
+}
+
+.form-main-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-div {
+  width: 456px;
+  height: 440px;
+  background-color: #0c0b10;
+  border-radius: 8px;
+  opacity: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-head {
+  color: #ffffff;
+  font-style: semibold;
+  font-weight: 600;
+  font-size: 32px;
+  letter-spacing: 0px;
+  width: 78px;
+  height: 40px;
+  align-self: center;
+}
+.submit-btn {
+  width: 360px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: #e50914;
+  border: none;
+  outline: none;
+  margin-top: 10px;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 14px;
+  color: #f8fafc;
+}
+
+.err-para {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  color: #dc2626;
+}
