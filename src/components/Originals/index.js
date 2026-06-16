@@ -1,4 +1,5 @@
 import {Component} from 'react'
+import {Link} from 'react-router-dom'
 import Slider from 'react-slick'
 import Cookies from 'js-cookie'
 import Loader from 'react-loader-spinner'
@@ -115,13 +116,15 @@ class Originals extends Component {
       <div className="slider-container">
         <Slider {...settings}>
           {originalDataList.map(item => (
-            <div key={item.id} className="slider-item">
-              <img
-                src={item.backdroppath}
-                alt={item.title}
-                className="slider-poster"
-              />
-            </div>
+            <Link to={`/movies/${item.id}`}>
+              <div key={item.id} className="slider-item">
+                <img
+                  src={item.backdroppath}
+                  alt={item.title}
+                  className="slider-poster"
+                />
+              </div>
+            </Link>
           ))}
         </Slider>
       </div>

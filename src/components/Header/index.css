@@ -4,9 +4,9 @@
   height: 103px;
   width: 1005;
 }
-.header-logo {
+.link {
+  text-decoration: none;
 }
-
 .home-header {
   font-weight: 700;
   font-style: bold;

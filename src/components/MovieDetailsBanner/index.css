@@ -1,0 +1,39 @@
+.bg-test-color {
+  color: #ffffff;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+.detail-title {
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 100%;
+  padding-top: 183px;
+  color: #ffffff;
+}
+
+.detail-overview {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 26px;
+  padding-top: 20px;
+  width: 50%;
+}
+.detail-time {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  padding-top: 15px;
+  margin-right: 15px;
+}
+.detail-release {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  padding-top: 15px;
+  margin-right: 15px;
+}
+.detail-flex-time {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}

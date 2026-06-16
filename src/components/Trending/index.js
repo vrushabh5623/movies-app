@@ -1,4 +1,5 @@
 import {Component} from 'react'
+import {Link} from 'react-router-dom'
 import Cookies from 'js-cookie'
 import Slider from 'react-slick'
 import Loader from 'react-loader-spinner'
@@ -98,13 +99,15 @@ class Trending extends Component {
       <div className="slider-container">
         <Slider {...settings}>
           {trendingNowDatalist.map(item => (
-            <div key={item.id} className="slider-item">
-              <img
-                src={item.backdropPath}
-                alt={item.title}
-                className="slider-poster"
-              />
-            </div>
+            <Link to={`/movies/${item.id}`}>
+              <div key={item.id} className="slider-item">
+                <img
+                  src={item.backdropPath}
+                  alt={item.title}
+                  className="slider-poster"
+                />
+              </div>
+            </Link>
           ))}
         </Slider>
       </div>

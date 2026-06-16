@@ -1,6 +1,7 @@
 import Header from '../Header'
 import Trending from '../Trending'
 import Originals from '../Originals'
+import Footer from '../Footer'
 import './index.css'
 
 const MovieHomePage = () => (
@@ -24,6 +25,7 @@ const MovieHomePage = () => (
       <Trending />
       <h1 className="trend-head">Originals</h1>
       <Originals />
+      <Footer />
     </div>
   </>
 )

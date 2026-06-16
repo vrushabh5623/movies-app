@@ -1,16 +1,25 @@
+import {Link} from 'react-router-dom'
 import './index.css'
 
 const Header = () => (
   <div className="header-container">
     <div className="header-logo-avtar">
       <div className="logo-home">
-        <img
-          src="https://i.postimg.cc/8z16zdMX/Group-7399-(2).png"
-          className="head-logo"
-          alt="header-logo"
-        />
-        <p className="home-header">Home</p>
-        <p className="home-header">Popular</p>
+        <Link to="/" className="link">
+          <img
+            src="https://i.postimg.cc/8z16zdMX/Group-7399-(2).png"
+            className="head-logo"
+            alt="header-logo"
+          />
+        </Link>
+
+        <Link to="/" className="link">
+          <p className="home-header">Home</p>
+        </Link>
+
+        <Link to="/popularpage" className="link">
+          <p className="home-header">Popular</p>
+        </Link>
       </div>
       <div className="icon-profile">
         <img

@@ -1,0 +1,32 @@
+.popular-bg {
+  background-color: #000000;
+  /* height: 100vh; */
+  min-height: 100vh;
+  background-size: cover;
+  padding-bottom: 50px;
+}
+
+.pupular-main-container {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.popular-head {
+  color: #ffffff;
+}
+
+.popular-img {
+  width: 310px;
+  height: 200px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.popular-all-img {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
