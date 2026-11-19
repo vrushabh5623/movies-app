@@ -38,4 +38,20 @@
 
 .search-icon {
   margin-right: 20px;
+  font-size: 20px;
+  color: #ffffff;
+}
+.input-container {
+  margin-right: 20px;
+}
+
+.search-input {
+  width: 264px;
+  height: 40px;
+  border-radius: 4px;
+  color: #ffffff;
+  background-color: #000000;
+  font-size: 20px;
+  padding: 10px;
+  border: 1px solid #ffffff;
 }

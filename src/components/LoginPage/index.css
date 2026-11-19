@@ -2,15 +2,17 @@
   background-image: url('https://i.postimg.cc/RFkbKwy5/netfilx-1.png');
   height: 100vh;
   width: 100vw;
-
+  background-size: cover;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  /* justify-content: center;
+  align-items: center; */
 }
 
 .logo {
   padding: 30px 0px 0px 50px;
+  width: 180px;
+  height: 52px;
 }
 
 .username-label {
@@ -52,6 +54,8 @@
 .form-main-div {
   display: flex;
   flex-direction: column;
+  padding-top: 7%;
+  padding-left: 33%;
 }
 
 .form-div {
@@ -59,7 +63,7 @@
   height: 440px;
   background-color: #0c0b10;
   border-radius: 8px;
-  opacity: 80%;
+  /* opacity: 80%; */
   display: flex;
   flex-direction: column;
   align-items: center;

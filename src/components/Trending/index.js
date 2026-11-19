@@ -99,7 +99,7 @@ class Trending extends Component {
       <div className="slider-container">
         <Slider {...settings}>
           {trendingNowDatalist.map(item => (
-            <Link to={`/movies/${item.id}`}>
+            <Link to={`/movies/${item.id}`} key={item.id} target="blank">
               <div key={item.id} className="slider-item">
                 <img
                   src={item.backdropPath}
